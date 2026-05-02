@@ -1,12 +1,14 @@
-import { Component, signal } from '@angular/core';
+import { Component } from '@angular/core';
 import { Perfil } from './perfil/perfil';
-
+import { ListaTareas } from './lista-tareas/lista-tareas';
+ 
 @Component({
   selector: 'app-root',
-  imports: [Perfil],
+  standalone: true,
+  imports: [Perfil, ListaTareas],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
 export class App {
-  protected readonly title = signal('mi1proyectoangular');
+  protected title = 'mi-primer-app';
 }
